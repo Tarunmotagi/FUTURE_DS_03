@@ -215,6 +215,3 @@ This project demonstrates practical skills in:
 - Business Insights
 - Actionable Recommendations
 
-│   └── Funnel_Analysis.png
-│
-└── README.md
