@@ -215,19 +215,6 @@ This project demonstrates practical skills in:
 - Business Insights
 - Actionable Recommendations
 
-Repository Structure
-
-```text
-FUTURE_DS_03/
-│
-├── Data/
-│   └── D2C_Marketing_Funnel_Data.csv
-│
-├── PowerBI/
-│   └── D2C_Marketing_Funnel_Analysis.pbix
-│
-├── Screenshots/
-│   ├── Executive_Overview.png
 │   └── Funnel_Analysis.png
 │
 └── README.md
